@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T23:45:00.538Z",
+  "generatedAt": "2026-12-16T23:46:06.090Z",
   "problems": {
     "0001": {
       "problemId": "0001",
@@ -62,6 +62,47 @@
       ],
       "lastSyncedSubmissionId": "2042590303",
       "updatedAt": "2026-12-16T23:45:00.538Z"
+    },
+    "0009": {
+      "problemId": "0009",
+      "slug": "0009-palindrome-number",
+      "title": "Palindrome Number",
+      "titleSlug": "palindrome-number",
+      "url": "https://leetcode.com/problems/palindrome-number/",
+      "difficulty": "Easy",
+      "acceptanceRate": 61.149025574053994,
+      "officialTags": [
+        "Math"
+      ],
+      "categories": [
+        "Math"
+      ],
+      "metadataIncomplete": false,
+      "languages": [
+        "python"
+      ],
+      "files": [
+        {
+          "path": "Math/0009-palindrome-number/README.md",
+          "category": "Math",
+          "kind": "readme",
+          "language": null,
+          "hash": "b1b5530392403358c1ff70c6ed579bcf56d5fb195e4298e61d87fa7d773c3ea1",
+          "blobSha": "85d08c6bed627a5323b0b56129c2d27576357cd0",
+          "version": 1
+        },
+        {
+          "path": "Math/0009-palindrome-number/solution.py",
+          "category": "Math",
+          "kind": "solution",
+          "language": "python",
+          "hash": "faf6e9144e11ac9cab013a4edc2253a8142ae86aae6590cc5d3c8eb6bc983a30",
+          "blobSha": "851f04e83169e0420be376d9d0fb949742a86ca3",
+          "version": 1
+        }
+      ],
+      "lastSyncedSubmissionId": "2218741019",
+      "updatedAt": "2026-12-16T23:46:06.090Z"
     }
   }
 }

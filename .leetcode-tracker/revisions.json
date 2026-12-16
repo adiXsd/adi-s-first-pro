@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T23:45:00.538Z",
+  "generatedAt": "2026-12-16T23:46:06.090Z",
   "problems": {
     "0001": {
       "problemId": "0001",
@@ -8,6 +8,16 @@
       "title": "Two Sum",
       "lastReviewedAt": null,
       "nextReviewAt": "2026-12-17T23:42:54.872Z",
+      "currentIntervalDays": 1,
+      "successfulReviews": 0,
+      "history": []
+    },
+    "0009": {
+      "problemId": "0009",
+      "slug": "0009-palindrome-number",
+      "title": "Palindrome Number",
+      "lastReviewedAt": null,
+      "nextReviewAt": "2026-12-17T23:46:06.090Z",
       "currentIntervalDays": 1,
       "successfulReviews": 0,
       "history": []
