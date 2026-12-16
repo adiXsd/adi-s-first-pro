@@ -7,7 +7,7 @@
 - **Topics:** `Array`, `Hash Table`
 - **Solutions:** `solution.py`
 - **Categories:** `Array`, `Hash-Table`
-- **Last synced:** 2026-12-16T23:42:54.213Z
+- **Last synced:** 2026-12-16T23:44:59.879Z
 
 ## Approach
 
