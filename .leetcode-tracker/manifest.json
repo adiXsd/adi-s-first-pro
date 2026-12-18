@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T23:46:06.090Z",
+  "generatedAt": "2026-12-18T16:01:04.478Z",
   "problems": {
     "0001": {
       "problemId": "0001",
@@ -103,6 +103,87 @@
       ],
       "lastSyncedSubmissionId": "2218741019",
       "updatedAt": "2026-12-16T23:46:06.090Z"
+    },
+    "0002": {
+      "problemId": "0002",
+      "slug": "0002-add-two-numbers",
+      "title": "Add Two Numbers",
+      "titleSlug": "add-two-numbers",
+      "url": "https://leetcode.com/problems/add-two-numbers/",
+      "difficulty": "Medium",
+      "acceptanceRate": 49.81930600374487,
+      "officialTags": [
+        "Linked List",
+        "Math",
+        "Recursion"
+      ],
+      "categories": [
+        "Linked-List",
+        "Math",
+        "Recursion"
+      ],
+      "metadataIncomplete": false,
+      "languages": [
+        "python"
+      ],
+      "files": [
+        {
+          "path": "Linked-List/0002-add-two-numbers/README.md",
+          "category": "Linked-List",
+          "kind": "readme",
+          "language": null,
+          "hash": "9aaceec3fd8d844f30c83c75ed89ed1dfb86c6d22619ce6d9ca86b2768de1b0d",
+          "blobSha": "1de45a8e240cf2e7bb12bf23da91cffe1d377e54",
+          "version": 1
+        },
+        {
+          "path": "Linked-List/0002-add-two-numbers/solution.py",
+          "category": "Linked-List",
+          "kind": "solution",
+          "language": "python",
+          "hash": "a8c9327423e9d7e81ab8e037783b49ccec58c681d48b09f4e2f8d4ce5cbc191f",
+          "blobSha": "deb21f9e82da8f97f308c53e07c9b9f99113f8d7",
+          "version": 1
+        },
+        {
+          "path": "Math/0002-add-two-numbers/README.md",
+          "category": "Math",
+          "kind": "readme",
+          "language": null,
+          "hash": "9aaceec3fd8d844f30c83c75ed89ed1dfb86c6d22619ce6d9ca86b2768de1b0d",
+          "blobSha": "1de45a8e240cf2e7bb12bf23da91cffe1d377e54",
+          "version": 1
+        },
+        {
+          "path": "Math/0002-add-two-numbers/solution.py",
+          "category": "Math",
+          "kind": "solution",
+          "language": "python",
+          "hash": "a8c9327423e9d7e81ab8e037783b49ccec58c681d48b09f4e2f8d4ce5cbc191f",
+          "blobSha": "deb21f9e82da8f97f308c53e07c9b9f99113f8d7",
+          "version": 1
+        },
+        {
+          "path": "Recursion/0002-add-two-numbers/README.md",
+          "category": "Recursion",
+          "kind": "readme",
+          "language": null,
+          "hash": "9aaceec3fd8d844f30c83c75ed89ed1dfb86c6d22619ce6d9ca86b2768de1b0d",
+          "blobSha": "1de45a8e240cf2e7bb12bf23da91cffe1d377e54",
+          "version": 1
+        },
+        {
+          "path": "Recursion/0002-add-two-numbers/solution.py",
+          "category": "Recursion",
+          "kind": "solution",
+          "language": "python",
+          "hash": "a8c9327423e9d7e81ab8e037783b49ccec58c681d48b09f4e2f8d4ce5cbc191f",
+          "blobSha": "deb21f9e82da8f97f308c53e07c9b9f99113f8d7",
+          "version": 1
+        }
+      ],
+      "lastSyncedSubmissionId": "2219938617",
+      "updatedAt": "2026-12-18T16:01:04.478Z"
     }
   }
 }
